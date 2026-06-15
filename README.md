@@ -209,7 +209,7 @@ Students can organize tasks, participate in study groups, collaborate with peers
 ![Express](https://img.shields.io/badge/Express-20232A?style=for-the-badge\&logo=express\&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-20232A?style=for-the-badge\&logo=mongodb\&logoColor=47A248)
 
-[![View Code →](https://img.shields.io/badge/View%20Code%20→-FF7A3C?style=for-the-badge\&logo=github\&logoColor=white)](ADD_REPO_LINK_HERE)
+[![View Code →](https://img.shields.io/badge/View%20Code%20→-FF7A3C?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/Nageshmansuke/EduHive.git)
 
 ---
 
