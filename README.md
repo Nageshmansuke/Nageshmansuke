@@ -253,7 +253,6 @@ A responsive fleet management dashboard built with React, featuring real-time ve
 
 ### Key Features
 
-- Live Vehicle Status
 - Interactive Dashboard
 - Authentication
 - Data Visualization
